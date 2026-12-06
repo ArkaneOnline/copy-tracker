@@ -1826,6 +1826,17 @@
         "tags": [
           "LDM"
         ]
+      },
+      {
+        "id": 153586734,
+        "name": "Every End Optimized",
+        "creator": "Rulmyy",
+        "status": "approved",
+        "reason": "Same as foodynooby's LDM with ghost trail, object glow and block transitions re-added.",
+        "tags": [
+          "LDM",
+          "StartPos"
+        ]
       }
     ]
   },
