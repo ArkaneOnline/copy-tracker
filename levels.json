@@ -328,7 +328,18 @@
     "id": 62912799,
     "name": "Ashley Wave Trials",
     "creator": "OddMod",
-    "copies": []
+    "copies": [
+      {
+        "id": 134011118,
+        "name": "Awt Startpos dis pin",
+        "creator": "Rikkik",
+        "status": "approved",
+        "reason": "Disables the pink girl from start positions.",
+        "tags": [
+          "StartPos"
+        ]
+      }
+    ]
   },
   {
     "id": 63996127,
