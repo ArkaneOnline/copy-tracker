@@ -1848,6 +1848,16 @@
           "LDM",
           "StartPos"
         ]
+      },
+      {
+        "id": 144478742,
+        "name": "Every End Optimized",
+        "creator": "iliasNagrebetsk",
+        "status": "approved",
+        "reason": "Optimizes ground/background assets.",
+        "tags": [
+          "LDM"
+        ]
       }
     ]
   },
